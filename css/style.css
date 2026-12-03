@@ -274,3 +274,9 @@ footer .tagline {
 .wordmark .film-can { width: 1.9rem; height: 1.9rem; flex: none; transition: transform .6s ease; }
 .wordmark:hover .film-can, .wordmark:focus-visible .film-can { transform: rotate(72deg); }
 @media (max-width: 640px) { .wordmark .film-can { width: 1.5rem; height: 1.5rem; } }
+
+/* Chapter lists on director and actor pages */
+.chapters { columns: 2; column-gap: 2.5rem; padding-left: 1.6rem; margin: 1rem 0 1.5rem; }
+.chapters li { break-inside: avoid; padding: .2rem 0; }
+.chapters li::marker { font-family: var(--mono); font-size: .8em; color: var(--gray); }
+@media (max-width: 640px) { .chapters { columns: 1; } }
