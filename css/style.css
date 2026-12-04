@@ -294,3 +294,12 @@ footer .tagline {
 .now-grid .frame.now.feature .frame-body h3 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
 @media (max-width: 1000px) and (min-width: 761px) { .now-grid:has(.feature) { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 760px) { .now-grid:has(.feature) { grid-template-columns: 1fr; } .now-grid .frame.now.feature { grid-template-columns: 1fr; } .now-grid .frame.now.feature .now-thumb { grid-row: auto; aspect-ratio: 16/9; height: auto; } }
+
+/* Patreon calls to action */
+.nav-support { border: 1px solid var(--white); padding: .35rem .7rem; }
+.nav-support:hover, .nav-support:focus-visible, .nav-support[aria-current="page"] { background: var(--white); color: var(--black) !important; }
+.patreon-strip { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; max-width: 1100px; margin: 1.2rem auto 0; padding: 1rem 1.2rem; border: 3px solid var(--black); background: var(--white); }
+.patreon-strip p { margin: 0; flex: 1 1 320px; font-size: .98rem; }
+.patreon-strip .btn { flex: none; }
+.patreon-line { margin-top: 1.2rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .04em; }
+.patreon-line a { color: inherit; }
